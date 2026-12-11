@@ -1,0 +1,14 @@
+---
+import Container from './Container.astro';
+import { site } from '../data/site';
+---
+
+<footer class="border-border text-muted border-t py-8 text-sm">
+  <Container class="flex flex-col justify-between gap-2 sm:flex-row">
+    <p>
+      Guide à jour au {site.asOf} (version {site.version}) · la classe vient de sortir, les chiffres
+      vont bouger
+    </p>
+    <p>Guide de fan, sans lien avec Ankama · DOFUS © Ankama</p>
+  </Container>
+</footer>

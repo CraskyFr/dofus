@@ -1,0 +1,75 @@
+---
+layout: ../layouts/GuideLayout.astro
+title: Éléments et sorts
+lead: Quatre éléments jouables, aucun à éviter. Seul, le Feu se soigne en tapant ; l'Eau tape le plus fort au 200. À partir du niveau 95, chaque paire de sorts te force à choisir une variante.
+---
+
+## Les quatre éléments en une ligne
+
+D'après Soren (5 décembre 2026) : les quatre se jouent en leveling, le choix dépend de ton style.
+
+| Élément | Caractéristique | Style                                                                      | Seul                                                                                        |
+| ------- | --------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| **Feu** | Intelligence    | Corps à corps, vol de vie, puissance qui monte, soins des monstres réduits | **Le plus sûr** : Foulée Rubiconde (25) vole de la vie en zone, Feu Noir dès le 10          |
+| **Eau** | Chance          | Soins, très bon placement (pousser, attirer, échanger), bons dégâts        | Très fort, mais pas de vol de vie à part Feu Noir ; meilleur tour au 200 selon les solveurs |
+| Terre   | Force           | Jouer avec les PA (en donner, en retirer), placements                      | Vol de vie en zone seulement au 95 (Tertre Enseveli) ; voie réputée exigeante en stuff      |
+| Air     | Agilité         | Boucliers, mobilité, une cible à la fois, vol de vie (Sirocco au 20)       | Correct ; le plus faible au 200 selon les solveurs (3 517 contre 4 156 à 4 473)             |
+
+Meilleur tour estimé au niveau 200 en stuff optimisé, sans bonus de lignée (solveur du [Guide Bellaphone](https://bellaphone.github.io/), version 3.8.2.5) : **Eau 4 473**, Multi 4 243, Terre 4 160, **Feu 4 156**, Air 3 517. Avec la meilleure lignée : Eau 4 947 (Ocre), Feu 4 447 (Ébène). Ce sont des calculs, pas des essais en jeu.
+
+**Bi-élément** : Feu + Terre, Feu + Air, Eau + Terre et Eau + Air te laissent prendre tous les sorts des deux éléments ; Feu + Eau et Terre + Air se disputent les mêmes variantes (voir plus bas). Le multi tape moins fort mais joue tous ses sorts.
+
+## Les sorts de base (niveau 1 à 85)
+
+Valeurs au déblocage (Soren, DofusDB 3.8.7.16). Chaque élément a un sort au niveau 1 qui tape un ennemi **ou** aide un allié (toi compris).
+
+| Niveau | Sort                   | Élément  | PA  | Portée | Effet                                                                                         |
+| ------ | ---------------------- | -------- | --- | ------ | --------------------------------------------------------------------------------------------- |
+| 1      | **Feu Sacré**          | Feu      | 2   | 1-6    | 8 à 10, ou puissance à un allié                                                               |
+| 1      | **Chant des Sirènes**  | Eau      | 3   | 1-5    | 14 à 16, pousse ou attire                                                                     |
+| 1      | Réminiscence           | Terre    | 3   | 0-6    | 14 à 16, ou PA à un allié                                                                     |
+| 1      | Zéphyr                 | Air      | 2   | 0-6    | 7 à 9, ou bouclier à un allié                                                                 |
+| 5      | **Feu Blanc**          | meilleur | —   | —      | Soin dans ton meilleur élément                                                                |
+| 10     | **Feu Noir**           | meilleur | 2   | —      | Vol de vie dans ton meilleur élément (6 à 8) ; le vol ne touche qu'une cible dans ta Bellaura |
+| 20     | Sirocco                | Air      | 3   | 1-4    | Vol de vie 14 à 16, te rapproche de la cible                                                  |
+| 25     | **Foulée Rubiconde**   | Feu      | 3   | 3-4    | Vol de vie 14 à 16 en zone, et téléportation                                                  |
+| 30     | **Plongeon**           | Eau      | 3   | 1-2    | 19 à 21 aux ennemis ou soin aux alliés, échange de place                                      |
+| 35     | Djebel                 | Terre    | 2   | 0-5    | 9 à 11 en zone, retire des PA                                                                 |
+| 50     | **Lance Azur**         | Eau      | 3   | 1-4    | 16 à 18 en zone, +5 à 7 sur les ennemis à la fois dans la zone et la Bellaura                 |
+| 55     | Lames de Vent          | Air      | 3   | 0-3    | 16 à 18 en zone                                                                               |
+| 60     | Hache d'Ambre          | Terre    | 5   | 0-3    | 29 à 32 en zone, retire des PA                                                                |
+| 65     | **Marteau Brasillant** | Feu      | 4   | 0-2    | 30 à 33 en zone, soins des ennemis réduits                                                    |
+| 70     | Chœur Cristallin       | meilleur | —   | —      | Soigne les alliés et blesse les ennemis en zone                                               |
+| 80     | Épée Opaline           | Neutre   | —   | —      | Dégâts selon tes PV restants                                                                  |
+| 85     | Faux Ténébreuse        | Neutre   | —   | —      | Dégâts selon la vie érodée de l'ennemi                                                        |
+
+« — » : PA et portée non donnés par les sources lues. JeuxEnd cite aussi Chant Majestueux, Colonne de Lumière et Puits des Âmes, absents des pages de Soren : noms à vérifier en jeu.
+
+## Les variantes (à partir du niveau 95)
+
+Chaque paire est **un seul emplacement** : tu joues l'un ou l'autre. Niveau de la variante entre parenthèses ; leurs PA, portée et effets ne sont pas encore publiés.
+
+| Sort de base       | Variante               | En Feu                 | En Eau            |
+| ------------------ | ---------------------- | ---------------------- | ----------------- |
+| Zéphyr             | Tertre Enseveli (95)   | Zéphyr                 | Zéphyr            |
+| Feu Sacré          | Jusant (100)           | **Feu Sacré**          | Jusant            |
+| Chant des Sirènes  | Pyrolyse (105)         | **Pyrolyse**           | Chant des Sirènes |
+| Réminiscence       | Barkhane (110)         | Barkhane               | Barkhane          |
+| Sirocco            | Ziggourat (130)        | —                      | —                 |
+| Foulée Rubiconde   | Queue de Poisson (135) | Foulée Rubiconde       | Queue de Poisson  |
+| Plongeon           | Poing du Dragon (140)  | Poing du Dragon        | Plongeon          |
+| Djebel             | Horion (145)           | —                      | —                 |
+| Lance Azur         | Brasier (160)          | **Brasier**            | **Lance Azur**    |
+| Lames de Vent      | Frappe du Dragon (165) | —                      | Frappe du Dragon  |
+| Hache d'Ambre      | Khamsin (170)          | —                      | —                 |
+| Marteau Brasillant | Trombe Marine (175)    | **Marteau Brasillant** | Trombe Marine     |
+
+Colonnes Feu et Eau : choix du solveur du [Guide Bellaphone](https://bellaphone.github.io/) au niveau 200 quand il les donne (Pyrolyse plutôt que Chant des Sirènes en Feu : 1 429 contre 355 ; Brasier plutôt que Lance Azur ; Feu Sacré plutôt que Jusant ; Marteau Brasillant plutôt que Trombe Marine ; en Eau, Lance Azur, Chant des Sirènes, Jusant, Barkhane et Frappe du Dragon). Les autres cases suivent l'élément ; « — » : sans importance pour ton élément. **Funérailles** (180, meilleur élément) arrive à part.
+
+## Lequel jouer seul
+
+- **Feu, mon conseil pour un premier personnage** : Feu Sacré (2 PA) sur le monstre, ou sur ton compagnon pour la puissance, Feu Noir pour le vol de vie dès le 10, **Foulée Rubiconde au 25** (vol de vie en zone + téléportation) et **Marteau Brasillant au 65** au corps à corps. Tu te soignes en tapant, ce qui compte quand personne ne te soigne.
+- **Eau si tu préfères la distance** : Chant des Sirènes pour repousser, Plongeon pour soigner ou échanger de place, Lance Azur au 50 pour les groupes. Plus de dégâts au 200, mais il faut gérer tes PV avec Feu Blanc.
+- **Changer d'élément** : aucune source ne donne de niveau ; les variantes du 95 sont le bon moment pour se poser la question. Change tes parchemins et ton stuff en même temps (voir [Stuff](/stuff/)).
+
+Sources : [Soren — quel élément et quels sorts](https://soren-aou.fr/guides/element-bellaphone/) (5 décembre 2026), [JeuxEnd — lignées, Bellaura, sorts](https://www.jeuxend.com/blog/bellaphone-dofus-3-8-guide-lignees-bellaura-sorts) (9 décembre 2026), [Guide Bellaphone](https://bellaphone.github.io/builds/feu/200.html) (version 3.8.2.5).
